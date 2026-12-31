@@ -22,13 +22,13 @@ window.DATOS = {
   // Mientras esté vacía, el formulario avisa que no envió nada.
   formulario: "",
 
-  // Foto de portada, ej. "fotos/exterior-01.webp". 
-  portada: "fotos/exterior-07.webp",
+  // Foto de portada, ej. "exterior-01.webp". 
+  portada: "exterior-07.webp",
 
   // Videos. Un archivo propio de menos de 25 MB, o uno de YouTube con el código
-  // final del enlace: { youtube: "AbCdEfGhIjk", portada: "fotos/..." }
+  // final del enlace: { youtube: "AbCdEfGhIjk", portada: "..." }
   videos: [
-    { archivo: "videos/tour.mp4", portada: "fotos/exterior-05.webp" }
+    { archivo: "tour.mp4", portada: "exterior-05.webp" }
   ],
 
   // Publicación de Instagram que se ve dentro de la página. Las demás están en
